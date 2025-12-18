@@ -1,4 +1,4 @@
-print("Hello World! and welcome to Python programm.")
+print("Hello and welcome to Python programm.")
 
 print("Let's learn Python together!")
 
